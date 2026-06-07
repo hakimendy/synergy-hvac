@@ -28,8 +28,8 @@ import { useState, useEffect, useRef, createContext, useContext } from "react";
 import { createClient } from '@supabase/supabase-js';
 
 // ─── SUPABASE CONFIG ──────────────────────────────────────────────────────────
-const SUPABASE_URL  = "https://nerkwjzcvniammhxcndm.supabase.co";   // ← replace
-const SUPABASE_ANON = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im5lcmt3anpjdm5pYW1taHhjbmRtIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODA4MDQxMzgsImV4cCI6MjA5NjM4MDEzOH0.hWDf47NMxL3XHt0kymEuo7SLO-vzYnyFDeOfnJdhNE4";                      // ← replace
+const SUPABASE_URL  = import.meta.env.VITE_SUPABASE_URL;
+const SUPABASE_ANON = import.meta.env.VITE_SUPABASE_ANON;
 
 const supabase = createClient(SUPABASE_URL, SUPABASE_ANON);
 
